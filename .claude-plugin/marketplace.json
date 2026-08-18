@@ -1,0 +1,17 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "Ayron",
+    "url": "https://github.com/AyronK"
+  },
+  "description": "Personal library of Claude Code skills, each installable on its own",
+  "plugins": [
+    {
+      "name": "example-skill",
+      "source": "./",
+      "description": "Template skill showing the layout new skills should follow",
+      "skills": ["./skills/example-skill"],
+      "strict": false
+    }
+  ]
+}
