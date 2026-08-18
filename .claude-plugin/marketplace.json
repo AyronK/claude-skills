@@ -7,10 +7,10 @@
   "description": "Personal library of Claude Code skills, each installable on its own",
   "plugins": [
     {
-      "name": "example-skill",
+      "name": "clear-style",
       "source": "./",
-      "description": "Template skill showing the layout new skills should follow",
-      "skills": ["./skills/example-skill"],
+      "description": "Plain, clear technical-writing communication style for coding sessions",
+      "skills": ["./skills/clear-style"],
       "strict": false
     }
   ]

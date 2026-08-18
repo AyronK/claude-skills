@@ -15,12 +15,12 @@ Add the marketplace once per machine:
 Then install whichever skills a given project needs:
 
 ```
-/plugin install example-skill@claude-skills
+/plugin install clear-style@claude-skills
 ```
 
 List everything available with `/plugin`, or browse the `skills/` directory in this repo. Update
 your local copy of the catalog with `/plugin marketplace update`; update an installed skill to the
-latest version with `/plugin update example-skill@claude-skills`.
+latest version with `/plugin update clear-style@claude-skills`.
 
 To make a project always offer this marketplace to anyone who opens it, add to that project's
 `.claude/settings.json`:
@@ -75,5 +75,8 @@ installed independently of the others.
 4. Commit and push. Anyone with the marketplace added gets the new skill after
    `/plugin marketplace update`.
 
-`skills/example-skill/` is a placeholder demonstrating this layout — delete it (and its
-marketplace entry) once real skills are added.
+## Available skills
+
+- **`clear-style`** — plain, clear technical-writing communication style for coding
+  sessions. Manually invoked (`/clear-style:clear-style`); stays in effect until you say
+  to drop it.
